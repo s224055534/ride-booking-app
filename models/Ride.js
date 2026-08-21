@@ -16,6 +16,15 @@ const rideSchema = new mongoose.Schema({
   dropoffName: {
     type: String,
   },
+  distanceKm: {
+    type: Number,
+  },
+  durationMin: {
+    type: Number,
+  },
+  estimatedFare: {
+    type: Number,
+  },
   route: {
     distance: Number,
     duration: Number,
